@@ -10,7 +10,7 @@
 TodoCMS 是一套轻量、模块化、面向 AI 工作流的 PHP 建站系统：原生 HTML 模板 + MCP 智能链接，一键生成AI可理解编辑的模板结构与配色基础包；内置多语言、多站点、统一缓存与商城能力，普通虚拟主机即可运行，无需 Composer / Node.js。
 
 - 官网：<http://todocms.com>
-- 在线体验（后台演示）：<http://demo.todocms.com/admin/login.php>
+- 在线体验（test test2027）：<http://demo.todocms.com/admin/login.php>
 - GitHub：<https://github.com/todocms/TodoCMS>
 - 交流 QQ 群：**527961813**
 
