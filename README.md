@@ -4,7 +4,7 @@
 
 [![PHP](https://img.shields.io/badge/PHP-7.4%20~%208.5-777bb4.svg)](#环境要求)
 [![MySQL](https://img.shields.io/badge/MySQL-5.7%2B%20%2F%20MariaDB%2010.3%2B-4479a1.svg)](#环境要求)
-[![Version](https://img.shields.io/badge/Version-v1.1.26-006a60.svg)](http://todocms.com)
+[![Version](https://img.shields.io/badge/Version-v1.1.26-006a60.svg)](https://todocms.com)
 [![License](https://img.shields.io/badge/License-Proprietary-orange.svg)](#版本与授权)
 
 TodoCMS 是一套轻量、模块化、面向 AI 工作流的 PHP 建站系统：原生 HTML 模板 + MCP 智能链接，一键生成AI可理解编辑的模板结构与配色基础包；内置多语言、多站点、统一缓存与商城能力，普通虚拟主机即可运行，无需 Composer / Node.js。
@@ -274,7 +274,7 @@ define('TODO_DEBUG', true);   // 生产环境务必为 false
 
 ## 版本与授权
 
-- 当前稳定版：**v1.1.26**（更新日志见官网 <http://todocms.com>）。
+- 当前稳定版：**v1.1.26**（更新日志见官网 <https://todocms.com>）。
 - **免费版**：内容管理、邮件、多语言多站点、SEO、MCP 与 AI主题工作室等核心能力可长期免费使用。
 - **授权模块**：商城系统（商品 / 订单 / 支付 / 售后）与产品咨询/等级/积分为关联授权模块，未授权时入口隐藏、不影响站点其他功能，激活后即时解锁。
 - 本项目采用 **Proprietary（专有）授权**，非开源协议；使用、二次开发与分发请遵循官方授权条款。
@@ -286,8 +286,8 @@ define('TODO_DEBUG', true);   // 生产环境务必为 false
 
 - 官方 QQ 群：**527961813**
 - 问题反馈：<https://github.com/todocms/TodoCMS/issues>
-- 官网与文档：<http://todocms.com>
-- 在线体验后台：<http://demo.todocms.com/admin/login.php>
+- 官网与文档：<https://todocms.com>
+- 在线体验后台：<https://demo.todocms.com/admin/login.php>
 
 欢迎提交 相关问题反馈，便于快速bug定位。
 
